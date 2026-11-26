@@ -564,3 +564,9 @@ h1, h2, h3, .page-head h1, .ext-head h1 { font-family: var(--display); letter-sp
 .works li b { margin-left: auto; font-size: 13px; }
 .works li.yes b { color: var(--ok, #6fcf97); }
 .works li.no { opacity: .45; }
+
+/* the page's controls and pictures don't highlight when you drag over them; the guides, a page's readme and code
+   still select (to copy them) */
+.nav, header, button, .btn, .cat, .cats, .app-pick, .app-picks, .card, .tag, .apps, .badge, .side-card h2, .works, img, svg { -webkit-user-select: none; user-select: none; }
+img, svg { -webkit-user-drag: none; }
+.readme, .readme *, code, pre, kbd, input, textarea { -webkit-user-select: text; user-select: text; }
