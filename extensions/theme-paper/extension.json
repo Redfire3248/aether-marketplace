@@ -1,7 +1,7 @@
 {
   "id": "theme-paper",
   "name": "Paper",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Light and warm, like a page in a book.",
   "author": "Aether",
   "main": "main.js",
@@ -12,6 +12,11 @@
   ],
   "aether": ">=1.9.25",
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#f4efe6",
     "panel": "#ece5d8",
@@ -26,5 +31,45 @@
     "fn": "#1f5f99",
     "number": "#a84a22",
     "comment": "#736a5e"
-  }
+  },
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-paper",
+      "name": "Paper",
+      "dark": false,
+      "pack": "Light",
+      "ui": {
+        "bg": "#f4efe6",
+        "panel": "#ece5d8",
+        "editor": "#faf6ef",
+        "elevated": "#ffffff",
+        "hover": "#e3dacb",
+        "border": "#d6cbb8",
+        "text": "#2b2722",
+        "muted": "#61584e",
+        "faint": "#8a7f71",
+        "accent": "#a84a22",
+        "accent2": "#285f7b",
+        "accentText": "#ffffff",
+        "danger": "#b3261e",
+        "warn": "#8a5a00",
+        "ok": "#256b29"
+      },
+      "syntax": {
+        "keyword": "a3366d",
+        "string": "45701b",
+        "number": "a84a22",
+        "comment": "736a5e",
+        "fn": "1f5f99",
+        "type": "8a5a00",
+        "variable": "2b2722",
+        "operator": "5c5048",
+        "tag": "9c2f2f",
+        "attr": "8a5a00",
+        "regexp": "285f7b",
+        "constant": "a84a22"
+      }
+    }
+  ]
 }

@@ -24,7 +24,9 @@ An Aether extension is a folder with two files. It runs inside Aether and can ad
   "description": "Shows the words in the open file.",
   "author": "You",
   "main": "main.js",
-  "style": "style.css"
+  "style": "style.css",
+  "category": "Writing",
+  "apps": ["aether"]
 }
 ```
 
@@ -34,6 +36,8 @@ An Aether extension is a folder with two files. It runs inside Aether and can ad
 | `name`, `version`, `description`, `author` | Shown on the Extensions page. |
 | `main` | The script that runs (default `main.js`). |
 | `style` | Optional CSS added to Aether while the extension runs (for your own tabs, or to restyle Aether). |
+| `category` | One of Themes, Pets, Code, Web, Writing, Tools. |
+| `apps` | The apps it works in: `aether`, `game-maker`, `lab`. An extension that runs a script is for `aether` only. One that only adds themes or skins for the built-in pets can list all three: the Marketplace writes its colours into `extension.json` (`themes`, `skins`), and Game Maker and Aether Lab use them from there without running anything. |
 
 **`main.js`** runs once when the extension loads, with an `aether` object: the whole API, below.
 

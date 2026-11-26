@@ -1,7 +1,7 @@
 {
   "id": "theme-mint-cream",
   "name": "Mint Cream",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Light and fresh, soft greens.",
   "author": "Aether",
   "main": "main.js",
@@ -12,6 +12,11 @@
   ],
   "aether": ">=1.9.25",
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#eef6f1",
     "panel": "#e3efe8",
@@ -26,5 +31,45 @@
     "fn": "#1f62b8",
     "number": "#a84a0c",
     "comment": "#5f7468"
-  }
+  },
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-mint-cream",
+      "name": "Mint Cream",
+      "dark": false,
+      "pack": "Light",
+      "ui": {
+        "bg": "#eef6f1",
+        "panel": "#e3efe8",
+        "editor": "#f8fcfa",
+        "elevated": "#ffffff",
+        "hover": "#d6e6dd",
+        "border": "#c2d6ca",
+        "text": "#1b2a24",
+        "muted": "#4f6459",
+        "faint": "#6b8175",
+        "accent": "#0c6e52",
+        "accent2": "#7a3fa6",
+        "accentText": "#ffffff",
+        "danger": "#b3261e",
+        "warn": "#855500",
+        "ok": "#1a7040"
+      },
+      "syntax": {
+        "keyword": "7a3fa6",
+        "string": "1e7b45",
+        "number": "a84a0c",
+        "comment": "5f7468",
+        "fn": "1f62b8",
+        "type": "0b6b6b",
+        "variable": "1b2a24",
+        "operator": "44584d",
+        "tag": "b4235a",
+        "attr": "855500",
+        "regexp": "0a6f8f",
+        "constant": "a84a0c"
+      }
+    }
+  ]
 }

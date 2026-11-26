@@ -549,3 +549,18 @@ h1, h2, h3, .page-head h1, .ext-head h1 { font-family: var(--display); letter-sp
 
 /* names (variables) in code have a colour of their own too */
 .md pre .v { color: var(--c-var, #9fd3ff); }
+
+/* which apps an extension works in */
+.apps { display: inline-flex; align-items: center; gap: 3px; padding: 2px 6px 2px 4px; border-radius: 999px; background: var(--elevated); border: 1px solid var(--border); }
+.apps img { width: 16px; height: 16px; display: block; }
+.apps.on-theme { background: color-mix(in srgb, var(--t-bg, #000) 70%, transparent); border-color: var(--t-border, var(--border)); }
+.app-picks { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.app-pick { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--muted); font: 600 14px var(--sans); cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.app-pick:hover { color: var(--text); background: var(--hover); }
+.app-pick[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel)); }
+.app-pick .count { font-size: 12px; font-weight: 500; opacity: .7; }
+.works { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.works li { display: flex; align-items: center; gap: 10px; }
+.works li b { margin-left: auto; font-size: 13px; }
+.works li.yes b { color: var(--ok, #6fcf97); }
+.works li.no { opacity: .45; }

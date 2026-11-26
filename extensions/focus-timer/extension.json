@@ -1,7 +1,7 @@
 {
   "id": "focus-timer",
   "name": "Focus Timer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Focus in blocks with breaks between, from the status bar. It chimes at the end and counts your blocks for the day.",
   "author": "Aether",
   "main": "main.js",
@@ -11,5 +11,9 @@
     "timer"
   ],
   "aether": ">=1.9.22",
-  "category": "Tools"
+  "category": "Tools",
+  "apps": [
+    "aether"
+  ],
+  "scripts": true
 }

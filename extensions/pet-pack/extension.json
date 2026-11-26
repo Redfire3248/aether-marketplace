@@ -1,7 +1,7 @@
 {
   "id": "pet-pack",
   "name": "Pet Pack",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Three more pets for Aether: a frog, a penguin and a bunny. Their other looks are in Pet Pack Skins.",
   "author": "Aether",
   "main": "main.js",
@@ -11,5 +11,9 @@
     "fun"
   ],
   "aether": ">=1.9.22",
-  "category": "Pets"
+  "category": "Pets",
+  "apps": [
+    "aether"
+  ],
+  "scripts": true
 }

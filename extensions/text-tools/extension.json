@@ -1,7 +1,7 @@
 {
   "id": "text-tools",
   "name": "Text Tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Change case (camelCase, snake_case, Title Case and more), and sort, clean up, number or join lines.",
   "author": "Aether",
   "main": "main.js",
@@ -11,5 +11,9 @@
     "editing"
   ],
   "aether": ">=1.9.22",
-  "category": "Tools"
+  "category": "Tools",
+  "apps": [
+    "aether"
+  ],
+  "scripts": true
 }

@@ -1,13 +1,23 @@
 // Builds index.json from the extensions/ folders and checks each one. Run: node tools/build-index.js
 // (the check alone: node tools/build-index.js --check, which CI runs on every pull request)
+// It also runs each main.js with the tests' fake Aether to see what it adds. Themes and pet skins are only data, so
+// they are written into extension.json ("themes", "skins"): the native apps (Aether 2, Game Maker, Aether Lab) use
+// them from there without running any script. Anything else needs main.js to run ("scripts": true).
 const fs = require('fs');
 const path = require('path');
+const { load } = require('../tests/fake-aether');
 
 const ROOT = path.join(__dirname, '..');
 const EXT = path.join(ROOT, 'extensions');
 const FILE_OK = /^(?!.*\.\.)[\w-]+(\.[\w-]+)*(\/[\w-]+(\.[\w-]+)*)*\.(js|json|md|css|png|svg|txt|wav|mp3|ogg)$/i;
 const ID_OK = /^[a-z0-9][a-z0-9-]{1,40}$/;
 const CATEGORIES = ['Themes', 'Pets', 'Code', 'Web', 'Writing', 'Tools'];
+// the apps an extension can say it works in
+const APPS = ['aether', 'game-maker', 'lab'];
+// the pets every app has (skins for other pets need the extension that adds them, which is a script)
+const PETS = ['cat', 'dog', 'fox', 'slime', 'ghost', 'chick'];
+const WRITE = !process.argv.includes('--check');
+const plain = (v) => JSON.parse(JSON.stringify(v));
 const problems = [];
 const out = [];
 
@@ -40,9 +50,28 @@ for (const id of fs.readdirSync(EXT).sort()) {
     try { new Function(code); } catch (e) { bad(`${f}: ${e.message}`); }
     if (/\beval\s*\(|new Function\s*\(|require\s*\(\s*['"]child_process/.test(code)) bad(`${f}: eval, new Function and child_process are not allowed (use aether.shell.exec)`);
   }
+  // what it adds: themes and skins (data), or anything else (scripts)
+  let did = null;
+  try { did = load(id).did; } catch { /* it needs more than the fake Aether has (a page, say): a script */ }
+  const themes = did ? plain(did.themes) : [];
+  const skins = {};
+  if (did) for (const { kind, skins: list } of plain(did.skins)) (skins[kind] = skins[kind] || []).push(...list);
+  const onlyData = did && (themes.length || Object.keys(skins).length) && !did.pets.length && !did.status.length && !Object.keys(did.views).length && !Object.keys(did.listeners).length && !did.execs.length;
+  const gen = { scripts: !onlyData, themes: themes.length ? themes : undefined, skins: Object.keys(skins).length ? skins : undefined };
+  if (!Array.isArray(man.apps) || !man.apps.length || man.apps.some((a) => !APPS.includes(a))) bad('"apps" lists the apps it works in, from: ' + APPS.join(', '));
+  else if (gen.scripts && man.apps.some((a) => a !== 'aether')) bad('it runs a script, which only Aether runs: "apps" is ["aether"]');
+  else if (Object.keys(skins).some((k) => !PETS.includes(k)) && man.apps.some((a) => a !== 'aether')) bad('it has skins for a pet from another extension, which only Aether has: "apps" is ["aether"]');
+  // the data goes into extension.json (kept in step with main.js)
+  const want = { ...man, scripts: gen.scripts, themes: gen.themes, skins: gen.skins };
+  if (JSON.stringify(plain(want)) !== JSON.stringify(man)) {
+    if (WRITE) fs.writeFileSync(path.join(dir, 'extension.json'), JSON.stringify(plain(want), null, 2) + '\n');
+    else bad('extension.json is out of step with main.js: run node tools/build-index.js and commit it');
+  }
+  const fileList = WRITE ? filesOf(dir).sort().filter((f) => !SHOT.test(f)) : files;
+  const total = fileList.reduce((s2, f) => s2 + fs.statSync(path.join(dir, f)).size, 0);
   // a picture for its icon (icon.png or icon.svg), shown on its page
   const image = ['icon.png', 'icon.svg'].find((f) => files.includes(f));
-  out.push({ id, name: man.name, version: man.version, author: man.author, description: man.description, icon: man.icon || 'puzzle', image, screenshots: screenshots.length ? screenshots : undefined, tags: man.tags || [], category: man.category, preview: man.preview || undefined, aether: man.aether || '', files, size });
+  out.push({ id, name: man.name, version: man.version, author: man.author, description: man.description, icon: man.icon || 'puzzle', image, screenshots: screenshots.length ? screenshots : undefined, tags: man.tags || [], category: man.category, apps: man.apps, scripts: gen.scripts, preview: man.preview || undefined, themes: gen.themes, skins: gen.skins, aether: man.aether || '', files: fileList, size: total });
 }
 
 if (problems.length) { console.error('Problems:\n- ' + problems.join('\n- ')); process.exit(1); }

@@ -1,7 +1,7 @@
 {
   "id": "theme-pixel-cherry",
   "name": "Pixel Cherry",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Square pixels with a bite: dark red with cherry pink.",
   "author": "Aether",
   "main": "main.js",
@@ -12,6 +12,11 @@
     "pixel"
   ],
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#1d0b12",
     "panel": "#27101a",
@@ -27,5 +32,46 @@
     "number": "#ffa45c",
     "comment": "#a97f90"
   },
-  "aether": ">=1.9.25"
+  "aether": ">=1.9.25",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-pixel-cherry",
+      "name": "Pixel Cherry",
+      "dark": true,
+      "pack": "Pixel",
+      "style": "pixel",
+      "ui": {
+        "bg": "#1d0b12",
+        "panel": "#27101a",
+        "editor": "#220d16",
+        "elevated": "#341624",
+        "hover": "#3f1c2c",
+        "border": "#5a2a3f",
+        "text": "#ffeaf0",
+        "muted": "#cda0b0",
+        "faint": "#a07686",
+        "accent": "#ff5c8a",
+        "accent2": "#ffb44d",
+        "accentText": "#2a0612",
+        "danger": "#ff7a7a",
+        "warn": "#ffcb6b",
+        "ok": "#6fe0a0"
+      },
+      "syntax": {
+        "keyword": "ff5c8a",
+        "string": "ffd479",
+        "number": "ffa45c",
+        "comment": "a97f90",
+        "fn": "ff9ecb",
+        "type": "ffcf70",
+        "variable": "ffeaf0",
+        "operator": "f0b6c8",
+        "tag": "ff8a8a",
+        "attr": "ffcf70",
+        "regexp": "ffd479",
+        "constant": "ffa45c"
+      }
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "json-tools",
   "name": "JSON Tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Format, minify or sort the keys of JSON (the selection or the whole file), and see where the error is when it is not valid.",
   "author": "Aether",
   "main": "main.js",
@@ -12,5 +12,9 @@
     "data"
   ],
   "aether": ">=1.9.22",
-  "category": "Code"
+  "category": "Code",
+  "apps": [
+    "aether"
+  ],
+  "scripts": true
 }

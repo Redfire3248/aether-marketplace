@@ -1,7 +1,7 @@
 {
   "id": "theme-blood-moon",
   "name": "Blood Moon",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Dark and dramatic: black-red with a burning crimson.",
   "author": "Aether",
   "main": "main.js",
@@ -11,6 +11,11 @@
     "dark"
   ],
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#120809",
     "panel": "#1a0c0e",
@@ -26,5 +31,45 @@
     "number": "#ffa35c",
     "comment": "#a88083"
   },
-  "aether": ">=1.9.25"
+  "aether": ">=1.9.25",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-blood-moon",
+      "name": "Blood Moon",
+      "dark": true,
+      "pack": "Nature",
+      "ui": {
+        "bg": "#120809",
+        "panel": "#1a0c0e",
+        "editor": "#160a0c",
+        "elevated": "#241114",
+        "hover": "#2e1619",
+        "border": "#4a2226",
+        "text": "#fbeaea",
+        "muted": "#c99fa2",
+        "faint": "#a07679",
+        "accent": "#ff4d5e",
+        "accent2": "#ffb35c",
+        "accentText": "#2a0407",
+        "danger": "#ff7a7a",
+        "warn": "#ffcb6b",
+        "ok": "#6fe0a0"
+      },
+      "syntax": {
+        "keyword": "ff6b78",
+        "string": "ffd08a",
+        "number": "ffa35c",
+        "comment": "a88083",
+        "fn": "ff9fa8",
+        "type": "f5c45c",
+        "variable": "fbeaea",
+        "operator": "e8b6ba",
+        "tag": "ff8466",
+        "attr": "f5c45c",
+        "regexp": "ffd08a",
+        "constant": "ffa35c"
+      }
+    }
+  ]
 }

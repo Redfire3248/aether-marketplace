@@ -1,7 +1,7 @@
 {
   "id": "dog-skins",
   "name": "Dog Skins",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Three more looks for Aether's dog: Dalmatian, Corgi and Silver grey.",
   "author": "Aether",
   "main": "main.js",
@@ -11,5 +11,36 @@
     "skins"
   ],
   "category": "Pets",
-  "aether": ">=1.9.28"
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "aether": ">=1.9.28",
+  "scripts": false,
+  "skins": {
+    "dog": [
+      [
+        "dalmatian",
+        "Dalmatian",
+        "#f5f3ef",
+        "#ffffff",
+        "#2a2a30"
+      ],
+      [
+        "corgi",
+        "Corgi",
+        "#e38a3d",
+        "#fff4e6",
+        "#a65a1f"
+      ],
+      [
+        "silver",
+        "Silver grey",
+        "#a09d97",
+        "#dad7d0",
+        "#6a6762"
+      ]
+    ]
+  }
 }

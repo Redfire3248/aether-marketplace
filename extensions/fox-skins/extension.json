@@ -1,7 +1,7 @@
 {
   "id": "fox-skins",
   "name": "Fox Skins",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Three more looks for Aether's fox: Cross fox, Shadow and Spirit.",
   "author": "Aether",
   "main": "main.js",
@@ -11,5 +11,37 @@
     "skins"
   ],
   "category": "Pets",
-  "aether": ">=1.9.28"
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "aether": ">=1.9.28",
+  "scripts": false,
+  "skins": {
+    "fox": [
+      [
+        "cross",
+        "Cross fox",
+        "#c9692f",
+        "#f2dcc5",
+        "#3b2a24"
+      ],
+      [
+        "shadow",
+        "Shadow",
+        "#36323f",
+        "#8b8597",
+        "#1e1b25",
+        "#ffcc4d"
+      ],
+      [
+        "spirit",
+        "Spirit",
+        "#5aa8ff",
+        "#e4f1ff",
+        "#2a62c6"
+      ]
+    ]
+  }
 }

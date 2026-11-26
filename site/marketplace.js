@@ -2,13 +2,16 @@
 // filtered list can be shared).
 (function () {
   'use strict';
-  const { esc, loadIndex, community, badge, maker } = self.AetherSite;
+  const { esc, loadIndex, community, badge, maker, APPS, appsOf, appChips } = self.AetherSite;
   const $ = (id) => document.getElementById(id);
 
   document.addEventListener('DOMContentLoaded', async () => {
     const list = $('list'), q = $('q'), tagsEl = $('tags'), count = $('count');
     const params = new URLSearchParams(location.search);
     let cat = params.get('cat') || '';
+    let app = params.get('app') || '';
+    if (!APPS.some(([a]) => a === app)) app = '';
+    const appsEl = $('apps');
     q.value = params.get('q') || '';
 
     let all, base = '';
@@ -48,12 +51,12 @@
         <a class="card ext theme-card${(x.tags || []).includes('pixel') ? ' pixel' : ''}${(x.tags || []).includes('light') ? ' light' : ''}" style="${v};--i:${i}" href="${link(x)}">
           <h3>${esc(x.name)}</h3>
           <p>${esc(x.description)}</p>
-          <div class="t-foot"><span class="t-btn">${(x.tags || []).includes('pack') ? 'Pack' : (x.tags || []).includes('pixel') ? 'Pixel' : (x.tags || []).includes('light') ? 'Light' : 'Dark'}</span><span class="by">${x.community ? esc(x.author) + ' · ' : ''}v${esc(x.version)}</span></div>
+          <div class="t-foot">${appChips(x, 'on-theme')}<span class="t-btn">${(x.tags || []).includes('pack') ? 'Pack' : (x.tags || []).includes('pixel') ? 'Pixel' : (x.tags || []).includes('light') ? 'Light' : 'Dark'}</span><span class="by">${x.community ? esc(x.author) + ' · ' : ''}v${esc(x.version)}</span></div>
         </a>`;
     }
     function draw() {
       const ws = words(q.value);
-      const shown = all.filter((x) => (!cat || x.category === cat) && matches(x, ws));
+      const shown = all.filter((x) => (!cat || x.category === cat) && (!app || appsOf(x).includes(app)) && matches(x, ws));
       count.textContent = shown.length === all.length ? `${all.length} extensions` : `${shown.length} of ${all.length} extensions`;
       list.innerHTML = shown.length ? shown.map((x, i) => (x.preview ? themeCard(x, i) : `
         <a class="card ext${x.community ? ' shared' : ''}" style="--i:${i}" href="${link(x)}">
@@ -62,11 +65,12 @@
             <div><h3>${esc(x.name)}</h3><div class="by">${maker(x)} · v${esc(x.version)}${x.community ? ' · <span class="shared-tag">Shared</span>' : ''}</div></div>
           </div>
           <p>${esc(x.description)}</p>
-          <div class="tagrow">${(x.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+          <div class="tagrow">${appChips(x)}${(x.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
         </a>`)).join('') : '<p class="empty">No extensions match. Try other words, or <b>All</b>.</p>';
       const p = new URLSearchParams();
       if (q.value.trim()) p.set('q', q.value.trim());
       if (cat) p.set('cat', cat);
+      if (app) p.set('app', app);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
     }
 
@@ -76,6 +80,16 @@
       cat = b.dataset.cat;
       drawTags(); draw();
     });
+    // which app: All apps, Aether, Game Maker, Aether Lab
+    const appTabs = () => [['', 'All apps', all.length], ...APPS.map(([a, name]) => [a, name, all.filter((x) => appsOf(x).includes(a)).length])]
+      .map(([value, label, n]) => `<button class="app-pick" type="button" data-app="${esc(value)}" aria-pressed="${value === app}">${value ? `<img src="apps-${value}.png" alt="" width="20" height="20">` : ''}${esc(label)} <span class="count">${n}</span></button>`).join('');
+    if (appsEl) {
+      appsEl.innerHTML = appTabs();
+      appsEl.addEventListener('click', (e) => {
+        const b = e.target.closest('.app-pick'); if (!b) return;
+        app = b.dataset.app; appsEl.querySelectorAll('.app-pick').forEach((x) => x.setAttribute('aria-pressed', x.dataset.app === app)); draw();
+      });
+    }
     q.addEventListener('input', draw);
     drawTags(); draw();
 
@@ -86,6 +100,7 @@
       if (extra.length) {
         all = all.concat(extra).sort((a, b) => a.name.localeCompare(b.name));
         tagsEl.innerHTML = tabs(); pill = tagsEl.querySelector('.cat-pill');
+        if (appsEl) appsEl.innerHTML = appTabs();
         drawTags(); draw();
       }
     } catch { /* the Marketplace's own are there */ }

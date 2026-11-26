@@ -1,7 +1,7 @@
 {
   "id": "colour-swatches",
   "name": "Colour Swatches",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A small square of the colour before every colour in your code: #hex, rgb() and hsl(), in CSS, HTML, JS, JSON and more.",
   "author": "Aether",
   "main": "main.js",
@@ -13,5 +13,9 @@
   ],
   "aether": ">=1.9.22",
   "style": "style.css",
-  "category": "Web"
+  "category": "Web",
+  "apps": [
+    "aether"
+  ],
+  "scripts": true
 }

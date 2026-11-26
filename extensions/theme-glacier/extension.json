@@ -1,7 +1,7 @@
 {
   "id": "theme-glacier",
   "name": "Glacier",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Light and cool, crisp blues and greys.",
   "author": "Aether",
   "main": "main.js",
@@ -12,6 +12,11 @@
   ],
   "aether": ">=1.9.25",
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#eef3f8",
     "panel": "#e4ebf2",
@@ -26,5 +31,45 @@
     "fn": "#2563c9",
     "number": "#b04a09",
     "comment": "#627183"
-  }
+  },
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-glacier",
+      "name": "Glacier",
+      "dark": false,
+      "pack": "Light",
+      "ui": {
+        "bg": "#eef3f8",
+        "panel": "#e4ebf2",
+        "editor": "#f8fbfe",
+        "elevated": "#ffffff",
+        "hover": "#d9e3ee",
+        "border": "#c8d5e3",
+        "text": "#1d2733",
+        "muted": "#4f5e70",
+        "faint": "#728195",
+        "accent": "#2563c9",
+        "accent2": "#0d6e6e",
+        "accentText": "#ffffff",
+        "danger": "#c62828",
+        "warn": "#8d5b00",
+        "ok": "#1a6e3d"
+      },
+      "syntax": {
+        "keyword": "7a3fc4",
+        "string": "1e7b45",
+        "number": "b04a09",
+        "comment": "627183",
+        "fn": "2563c9",
+        "type": "0d6e6e",
+        "variable": "1d2733",
+        "operator": "4a5868",
+        "tag": "b42358",
+        "attr": "8d5b00",
+        "regexp": "b04a09",
+        "constant": "b42358"
+      }
+    }
+  ]
 }

@@ -2,7 +2,7 @@
 // name and details, how to install it, its screenshots (bigger when clicked), and its README, rendered from Markdown.
 (function () {
   'use strict';
-  const { icon, esc, loadIndex, size, REPO, community, badge, maker } = self.AetherSite;
+  const { icon, esc, loadIndex, size, REPO, community, badge, maker, APPS, appsOf } = self.AetherSite;
 
   // a theme's picture: Aether's window drawn in the theme's own colours
   const picture = (x) => {
@@ -85,10 +85,15 @@
       <div class="side-card">
         <h2>Install</h2>
         <ol class="install-steps">
-          <li>Open Aether. <a href="https://redfire3248.github.io/aether-download/">Get it</a> if you don't have it.</li>
+          <li>Open ${esc(appsOf(x).map((a) => (APPS.find((p) => p[0] === a) || [a, a])[1]).join(appsOf(x).length > 2 ? ', ' : ' or ').replace(/, ([^,]*)$/, ' or $1'))}. <a href="https://redfire3248.github.io/aether-download/download.html#apps">Get it</a> if you don't have it.</li>
           <li>Open <b>Extensions</b> (<kbd>Ctrl+Shift+X</kbd>), then <b>Aether Marketplace</b>.</li>
-          <li>Find <b>${esc(x.name)}</b> and click <b>Install</b>. It starts at once.</li>
+          <li>Find <b>${esc(x.name)}</b> and click <b>Install</b>.</li>
         </ol>
+      </div>
+      <div class="side-card">
+        <h2>Works in</h2>
+        <ul class="works">${APPS.map(([a, name]) => `<li class="${appsOf(x).includes(a) ? 'yes' : 'no'}"><img src="apps-${a}.png" alt="" width="24" height="24"><span>${esc(name)}</span><b>${appsOf(x).includes(a) ? 'Yes' : 'No'}</b></li>`).join('')}</ul>
+        <p class="small muted">${x.scripts === false ? 'Only colours: every app that lists it uses them, nothing runs.' : 'It runs a script, so it is for Aether only. Aether 2 runs scripts again in a coming update.'}</p>
       </div>
       <div class="side-card">
         <h2>Details</h2>

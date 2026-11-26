@@ -1,7 +1,7 @@
 {
   "id": "theme-lavender-mist",
   "name": "Lavender Mist",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Light and soft: pale purple with deep violet ink.",
   "author": "Aether",
   "main": "main.js",
@@ -11,6 +11,11 @@
     "light"
   ],
   "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
   "preview": {
     "bg": "#f1edf8",
     "panel": "#e8e2f2",
@@ -26,5 +31,45 @@
     "number": "#a8500f",
     "comment": "#6c6280"
   },
-  "aether": ">=1.9.25"
+  "aether": ">=1.9.25",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-lavender-mist",
+      "name": "Lavender Mist",
+      "dark": false,
+      "pack": "Light",
+      "ui": {
+        "bg": "#f1edf8",
+        "panel": "#e8e2f2",
+        "editor": "#faf8fd",
+        "elevated": "#ffffff",
+        "hover": "#dcd4ea",
+        "border": "#c4b8da",
+        "text": "#241d33",
+        "muted": "#584e6e",
+        "faint": "#7a708f",
+        "accent": "#6a3fc4",
+        "accent2": "#a32a7c",
+        "accentText": "#ffffff",
+        "danger": "#a81e2a",
+        "warn": "#7a5200",
+        "ok": "#1c6e3f"
+      },
+      "syntax": {
+        "keyword": "6a3fc4",
+        "string": "2c7a4b",
+        "number": "a8500f",
+        "comment": "6c6280",
+        "fn": "1f62b8",
+        "type": "86590a",
+        "variable": "241d33",
+        "operator": "4c4460",
+        "tag": "b3265f",
+        "attr": "86590a",
+        "regexp": "2c7a4b",
+        "constant": "a8500f"
+      }
+    }
+  ]
 }
