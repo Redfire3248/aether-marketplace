@@ -5,11 +5,12 @@
   'use strict';
   // name, pixel, dark, background, panel, line, text, muted, accent, accent 2, pink, text on the accent
   const LIST = [
-    ['Aether Night', 0, 1, '#0b0e1a', '#0e1222', '#1d2440', '#d7dcf0', '#7d86a8', '#7859f7', '#3ff3c8', '#ff7eb6', '#ffffff'],
+    ['Aether', 0, 1, '#05070f', '#0a0e1c', '#1b2340', '#e9edff', '#9ba5c9', '#3d8bff', '#3fe3ff', '#a77bff', '#031021'],
+    ['Aether Night', 0, 1, '#0b0e1a', '#0e1222', '#1d2440', '#d7dcf0', '#8a93b5', '#7859f7', '#3ff3c8', '#ff7eb6', '#ffffff'],
     ['Nebula', 0, 1, '#120b22', '#170f2b', '#2c1f4d', '#ebe1ff', '#a08cc8', '#ff5cc8', '#8f7bff', '#ff7ad9', '#120b22'],
-    ['Paper', 0, 0, '#f2f2f0', '#f7f7f5', '#e0e0db', '#222222', '#6b6b66', '#2f6fed', '#e8590c', '#c2255c', '#ffffff'],
-    ['Pixel Arcade', 1, 1, '#14152a', '#1a1c2c', '#566c86', '#f4f4f4', '#94b0c2', '#ef7d57', '#a7f070', '#c46c7c', '#1a1c2c'],
-    ['Pixel Game Boy', 1, 1, '#0f380f', '#183f18', '#4f7f1f', '#c4e36a', '#c5d687', '#9bbc0f', '#c4e36a', '#9bbc0f', '#0f380f'],
+    ['Paper', 0, 0, '#f2f2f0', '#f7f7f5', '#e0e0db', '#1f1f1f', '#56564f', '#2f6fed', '#c2410c', '#c2255c', '#ffffff'],
+    ['Pixel Arcade', 1, 1, '#14152a', '#1a1c2c', '#566c86', '#f4f4f4', '#a3bccc', '#ef7d57', '#a7f070', '#c46c7c', '#1a1c2c'],
+    ['Pixel Game Boy', 1, 1, '#0f380f', '#183f18', '#4f7f1f', '#c4e36a', '#a9c77a', '#9bbc0f', '#c4e36a', '#8bac0f', '#0f380f'],
   ];
   const KEY = 'aether-site-theme', root = document.documentElement;
   const mix = (a, b, p) => `color-mix(in srgb, ${a} ${p}%, ${b})`;
@@ -20,7 +21,11 @@
       // the colours of code in the guides, made from the theme so they read well on it
       'c-key': mix(accent, text, 72), 'c-fn': mix(accent2, text, 80), 'c-str': mix(LIST[i][10], text, 78), 'c-num': mix(dark ? '#ffb86b' : '#b4570f', text, 85), 'c-com': muted, 'c-var': mix(dark ? '#9fd3ff' : '#1d5fa8', text, 72) };
     for (const [k, v] of Object.entries(vars)) root.style.setProperty('--' + k, v);
+    root.style.setProperty('--pink', LIST[i][10]);
     root.dataset.theme = dark ? 'dark' : 'light';
+    root.dataset.mode = dark ? 'dark' : 'light';
+    // the moving sky and the effects take the new colours
+    try { dispatchEvent(new Event('aether-theme')); } catch { /* older browsers */ }
     if (px) root.dataset.style = 'pixel'; else delete root.dataset.style;
     const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = bg;
   }

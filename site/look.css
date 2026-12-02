@@ -1,0 +1,90 @@
+/* The Marketplace and the guides in the look of Aether's website (aether-download): its fonts, the moving sky at the
+   top (aurora.js), soft lights behind, glass boxes that lift, round buttons in the accent, and the click effects
+   (fx.js). It sits over style.css; the colours still come from themes.js (the same themes as the website). */
+
+:root {
+  --sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --glass: color-mix(in srgb, var(--text) 4.5%, transparent);
+  --glass-2: color-mix(in srgb, var(--text) 8%, transparent);
+  --line: color-mix(in srgb, var(--text) 11%, transparent);
+  --line-2: color-mix(in srgb, var(--text) 18%, transparent);
+  --radius: 20px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+:root[data-theme="light"] { --glass: color-mix(in srgb, #fff 70%, transparent); --glass-2: color-mix(in srgb, #fff 85%, transparent); }
+/* what the sky and the effects are drawn in */
+body { --a1: var(--accent); --a2: var(--accent2); --a3: var(--pink, var(--accent)); --on-a: var(--accent-text); }
+html, body { background: var(--bg); }
+body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+
+/* the sky at the top, the lights behind, a little grain */
+.sky { position: absolute; inset: 0 0 auto; height: 620px; z-index: -1; pointer-events: none; overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); }
+.sky .hero-gl { display: block; width: 100%; height: 100%; }
+.sky::after { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 70% at 50% 30%, transparent, var(--bg)); }
+.bg-lights { position: fixed; inset: 0; z-index: -2; pointer-events: none; overflow: hidden; }
+.bg-lights i { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; filter: blur(90px); opacity: .14; }
+.bg-lights i:nth-child(1) { background: var(--a1); left: -25vmax; top: 30vh; }
+.bg-lights i:nth-child(2) { background: var(--a2); right: -30vmax; top: 90vh; opacity: .09; }
+.grain { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+body > main, body > .docs-layout, body > .wrap { position: relative; }
+body { position: relative; }
+
+/* the top bar: a glass pill, as on the website */
+.top .wrap { max-width: 1100px; border-radius: 999px; background: color-mix(in srgb, var(--bg) 62%, transparent); border-color: var(--line); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); }
+.brand { font: 700 19px var(--display); letter-spacing: -.02em; }
+.nav { gap: 16px; }
+.nav a { font-size: 14.5px; font-weight: 500; }
+.nav a.nav-get { border-radius: 999px; background: linear-gradient(110deg, var(--accent), var(--accent2)) !important; color: var(--accent-text) !important; box-shadow: 0 8px 30px -10px color-mix(in srgb, var(--accent) 80%, transparent); }
+.nav a.nav-get:hover { color: var(--accent-text) !important; }
+.nav .nav-fam { display: inline-flex; align-items: center; gap: 6px; }
+.nav .nav-fam img { width: 18px; height: 18px; }
+@media (max-width: 980px) { .nav .nav-fam { display: none; } }
+
+/* headings: the website's display font, the big one in the theme's colours */
+h1, h2, h3 { font-family: var(--display); letter-spacing: -.025em; }
+.page-head h1, .ext-head h1, .docs-main .md > h1:first-child {
+  background: linear-gradient(100deg, var(--text) 10%, var(--accent2) 55%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.page-head { padding-top: 28px; }
+.page-head h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.05; margin-bottom: 12px; }
+
+/* boxes: glass that lifts and lights up */
+.card, .docs-pager a, .docs-hit, .side-card, .search, .app-pick, .cats {
+  background: linear-gradient(180deg, var(--glass-2), var(--glass)); border-color: var(--line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.card { border-radius: var(--radius); box-shadow: 0 30px 80px -30px rgb(0 0 0 / .6); transition: transform .45s var(--spring), border-color .3s, box-shadow .4s var(--ease); }
+a.card:hover, .card.ext:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent2) 45%, transparent); box-shadow: 0 30px 80px -30px rgb(0 0 0 / .6), 0 0 60px -18px color-mix(in srgb, var(--accent) 55%, transparent); text-decoration: none; }
+.side-card { border-radius: var(--radius); }
+
+/* buttons: round, the primary one in the accent's two colours */
+.btn { border-radius: 999px; background: var(--glass-2); border-color: var(--line-2); transition: transform .3s var(--spring), border-color .2s, box-shadow .3s; }
+.btn:hover { transform: translateY(-1px); }
+.btn.primary { border: 0; background: linear-gradient(110deg, var(--accent), var(--accent2)); color: var(--accent-text); box-shadow: 0 10px 34px -10px color-mix(in srgb, var(--accent) 85%, transparent); }
+.cat[aria-selected="true"], .app-pick[aria-pressed="true"] { background: linear-gradient(110deg, var(--accent), var(--accent2)); color: var(--accent-text); border-color: transparent; }
+.cats { border-radius: 16px; }
+
+/* the guides: the side list and the code in glass too */
+.docs-side .docs-topics, .docs-here { background: var(--glass); border-color: var(--line); border-radius: 16px; }
+.md pre { background: color-mix(in srgb, var(--bg) 78%, #000 10%); border: 1px solid var(--line); border-radius: 14px; }
+.md code { border-radius: 6px; }
+
+footer { border-top: 1px solid var(--line); margin-top: 60px; }
+
+/* effects (fx.js): rings and sparks where you click, a ripple in buttons, a light that follows the mouse */
+.fx-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 45; pointer-events: none; }
+.fx-spot { position: fixed; left: -300px; top: -300px; width: 600px; height: 600px; z-index: -1; pointer-events: none; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--a2) 14%, transparent), color-mix(in srgb, var(--a1) 5%, transparent) 55%, transparent);
+  opacity: 0; transition: opacity .6s; will-change: transform; }
+.fx-spot.on { opacity: 1; }
+.fx-host { overflow: hidden; isolation: isolate; }
+.fx-rip { position: absolute; z-index: -1; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgb(255 255 255 / .4), rgb(255 255 255 / .1) 60%, transparent);
+  transform: scale(0); animation: fx-rip .65s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes fx-rip { to { transform: scale(1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fx-canvas, .fx-spot, .sky .hero-gl { display: none; } }
+
+/* the pixel themes stay square and solid */
+[data-style="pixel"] .top .wrap, [data-style="pixel"] .btn, [data-style="pixel"] .nav a.nav-get, [data-style="pixel"] .card, [data-style="pixel"] .cats { border-radius: 0; }
+[data-style="pixel"] .page-head h1 { background: none; color: var(--text); }
+[data-style="pixel"] .fx-rip { border-radius: 0; }
