@@ -184,3 +184,8 @@ footer.foot .wrap { display: block; }
 [data-style="pixel"] .chip-tag, [data-style="pixel"] .chip-tag b, [data-style="pixel"] .mk-stats, [data-style="pixel"] .mk-make, [data-style="pixel"] .docs-main .md, [data-style="pixel"] .search, [data-style="pixel"] .nav a { border-radius: 0; }
 [data-style="pixel"] .grad, [data-style="pixel"] .foot-word { background: none; color: var(--accent); }
 [data-style="pixel"] .foot-word { color: color-mix(in srgb, var(--text) 14%, transparent); letter-spacing: 0; }
+
+/* a theme's card is painted in the theme itself (the glass above would make light themes' dark words unreadable) */
+.card.theme-card { background: var(--t-panel); border-color: var(--t-border); color: var(--t-text); }
+.card.theme-card.pixel { background: repeating-conic-gradient(color-mix(in srgb, var(--t-accent) 6%, transparent) 0 25%, transparent 0 50%) 0 0 / 8px 8px, var(--t-panel); border-color: var(--t-border); }
+.card.theme-card:hover { border-color: var(--t-accent); }

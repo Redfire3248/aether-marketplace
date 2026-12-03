@@ -54,7 +54,15 @@
           <div class="t-foot">${appChips(x, 'on-theme')}<span class="t-btn">${(x.tags || []).includes('pack') ? 'Pack' : (x.tags || []).includes('pixel') ? 'Pixel' : (x.tags || []).includes('light') ? 'Light' : 'Dark'}</span><span class="by">${x.community ? esc(x.author) + ' · ' : ''}v${esc(x.version)}</span></div>
         </a>`;
     }
+    // the counts follow what is picked: each kind counts only the chosen app's, each app only the chosen kind's
+    function counts() {
+      const forApp = all.filter((x) => !app || appsOf(x).includes(app)), forCat = all.filter((x) => !cat || x.category === cat);
+      for (const b of tagsEl.querySelectorAll('.cat')) b.querySelector('.count').textContent = b.dataset.cat ? forApp.filter((x) => x.category === b.dataset.cat).length : forApp.length;
+      if (appsEl) for (const b of appsEl.querySelectorAll('.app-pick')) b.querySelector('.count').textContent = b.dataset.app ? forCat.filter((x) => appsOf(x).includes(b.dataset.app)).length : forCat.length;
+      drawTags();
+    }
     function draw() {
+      counts();
       const ws = words(q.value);
       const shown = all.filter((x) => (!cat || x.category === cat) && (!app || appsOf(x).includes(app)) && matches(x, ws));
       count.textContent = shown.length === all.length ? `${all.length} extensions` : `${shown.length} of ${all.length} extensions`;
