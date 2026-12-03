@@ -2,18 +2,18 @@
 
 Aether is a family of native apps for making things. They share one look, the same themes and AI, and the Aether Marketplace:
 
-- **Aether**: the code editor. Every language and almost every file, with AI, the debugger, the terminal, Git, an App Maker that makes Windows and Android apps, Arduino with circuits you can simulate, and its own language (Aether Script).
+- **Aether Code**: the code editor. Every language and almost every file, with AI, the debugger, the terminal, Git, an App Maker that makes Windows and Android apps, Arduino with circuits you can simulate, and its own language (Aether Script).
 - **Aether Game Maker**: games. A game engine for 2D and 3D, Art Studio, Pixel Studio, Sound Studio, GUI Studio and Particle Studio, with classes you write yourself.
 - **Aether Lab**: plan a project on a canvas, then build it with AI agents, checking every change.
 - **Aether Studio** (coming): videos, pictures, sound and motion, and the PDF editor.
 
-Each app installs on its own, needs no account and no admin rights. Get them from the [download page](https://redfire3248.github.io/aether-download/download.html#apps).
+Each app installs on its own, needs no account and no admin rights. Get them from the [download page](https://redfire3248.github.io/aether/download.html#apps).
 
 ## New to Aether?
 
 1. [Install the app you want](install.md), then open it.
 2. Read [The window](window.md) to find your way around.
-3. In Aether, open a folder (**Ctrl+Alt+O**) and a file, and press **F5** to run it. See [Running code](run.md). In Game Maker, pick a game or a template on Home, and press **Ctrl+F5** to play it. See [The game engine](games.md).
+3. In Aether Code, open a folder (**Ctrl+Alt+O**) and a file, and press **F5** to run it. See [Running code](run.md). In Game Maker, pick a game or a template on Home, and press **Ctrl+F5** to play it. See [The game engine](games.md).
 
 Lost? Press **Ctrl+Shift+P** (or **F1**) in Aether and type what you want to do. Every command is there, with its shortcut.
 

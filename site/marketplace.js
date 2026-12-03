@@ -106,3 +106,6 @@
     } catch { /* the Marketplace's own are there */ }
   });
 })();
+
+// the hero's count: how many extensions there are
+(function () { const n = document.getElementById('stat-n'); if (!n) return; AetherSite.loadIndex().then((d) => { n.textContent = d.extensions.length; }).catch(() => {}); })();

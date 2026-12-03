@@ -103,7 +103,7 @@
   const maker = (x) => (!x.community && x.author === 'Aether' ? '<span class="by-aether">Aether</span><span class="trusted" title="Made by the Aether team and checked">Trusted</span>' : esc(x.author));
 
   // the apps an extension works in (index.json "apps"). One shared by a person runs a script: Aether only.
-  const APPS = [['aether', 'Aether'], ['game-maker', 'Game Maker'], ['lab', 'Aether Lab']];
+  const APPS = [['aether', 'Aether Code'], ['game-maker', 'Game Maker'], ['lab', 'Aether Lab'], ['studio', 'Aether Studio']];
   const appsOf = (x) => (Array.isArray(x.apps) && x.apps.length ? x.apps : ['aether']);
   const appChips = (x, cls = '') => `<span class="apps ${cls}" title="Works in ${esc(appsOf(x).map((a) => (APPS.find((p) => p[0] === a) || [a, a])[1]).join(', '))}">${APPS.filter(([a]) => appsOf(x).includes(a)).map(([a, name]) => `<img src="apps-${a}.png" alt="${esc(name)}" width="18" height="18">`).join('')}</span>`;
   root.AetherSite = { REPO, icon, esc, loadIndex, size, community, badge, maker, APPS, appsOf, appChips };

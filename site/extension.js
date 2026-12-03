@@ -85,7 +85,7 @@
       <div class="side-card">
         <h2>Install</h2>
         <ol class="install-steps">
-          <li>Open ${esc(appsOf(x).map((a) => (APPS.find((p) => p[0] === a) || [a, a])[1]).join(appsOf(x).length > 2 ? ', ' : ' or ').replace(/, ([^,]*)$/, ' or $1'))}. <a href="https://redfire3248.github.io/aether-download/download.html#apps">Get it</a> if you don't have it.</li>
+          <li>Open ${esc(appsOf(x).map((a) => (APPS.find((p) => p[0] === a) || [a, a])[1]).join(appsOf(x).length > 2 ? ', ' : ' or ').replace(/, ([^,]*)$/, ' or $1'))}. <a href="https://redfire3248.github.io/aether/download.html#apps">Get it</a> if you don't have it.</li>
           <li>Open <b>Extensions</b> (<kbd>Ctrl+Shift+X</kbd>), then <b>Aether Marketplace</b>.</li>
           <li>Find <b>${esc(x.name)}</b> and click <b>Install</b>.</li>
         </ol>

@@ -4,7 +4,7 @@ Aether is free, with no account.
 
 ## Windows
 
-1. On [Aether's page](https://redfire3248.github.io/aether-download/), press **Download for Windows**. You get `Aether-Setup.exe`.
+1. On [Aether's page](https://redfire3248.github.io/aether/), press **Download for Windows**. You get `Aether-Setup.exe`.
 2. Open it. Aether is new and not code-signed yet, so Windows may warn you. Press **More info**, then **Run anyway**.
 3. Pick where to install it and finish.
 
@@ -14,7 +14,7 @@ Windows 10 and 11 are supported.
 
 ## macOS
 
-Each release has two `.dmg` files: one for Apple silicon (`arm64`) and one for Intel Macs (`x64`). Find them under **All versions** on [Aether's page](https://redfire3248.github.io/aether-download/).
+Each release has two `.dmg` files: one for Apple silicon (`arm64`) and one for Intel Macs (`x64`). Find them under **All versions** on [Aether's page](https://redfire3248.github.io/aether/).
 
 Open the `.dmg` and drag Aether into Applications. The app is not signed yet. If macOS says it can't check it, open **System Settings > Privacy & Security** and press **Open Anyway**.
 
