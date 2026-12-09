@@ -67,6 +67,11 @@ a.card:hover, .card.ext:hover { transform: translateY(-4px); border-color: color
 
 /* the guides: the side list and the code in glass too */
 .docs-side .docs-topics, .docs-here { background: var(--glass); border-color: var(--line); border-radius: 16px; }
+/* the guide list: a padded glass card; group names line up with the links under them */
+.docs-side .docs-topics { border: 1px solid var(--line); padding: 10px 8px 12px; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.docs-side .docs-group { margin: 18px 0 6px; padding: 0 10px; }
+.docs-side #toc-nav > .docs-group:first-child { margin-top: 4px; }
+.docs-side #toc-nav a { margin: 1px 0; }
 .md pre { background: color-mix(in srgb, var(--bg) 78%, #000 10%); border: 1px solid var(--line); border-radius: 14px; }
 .md code { border-radius: 6px; }
 
