@@ -83,7 +83,8 @@
     for (let i = 0; i < s.length; i++) {
       const c = s[i];
       if (c === '\\' && s[i + 1] === '|') { cell += '\\|'; i++; continue; }
-      if (c === '`') code = !code;
+      // (a lone backtick, as in Ctrl+`, is just a character: code needs a closing one)
+      if (c === '`' && (code || s.indexOf('`', i + 1) !== -1)) code = !code;
       if (c === '|' && !code) { out.push(cell); cell = ''; continue; }
       cell += c;
     }

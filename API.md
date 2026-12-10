@@ -5,7 +5,7 @@ An Aether extension is a folder with two files. It runs inside Aether and can ad
 - **Get some:** Extensions (the puzzle icon, Ctrl+Shift+X) › **Aether Marketplace** › **Install**. They come from [the Aether Marketplace](https://github.com/Redfire3248/aether-marketplace), free for anyone, and update with one click.
 - **Make one in a minute:** Extensions › **Yours** › **New extension**. Aether makes a small working example and opens its `main.js`.
 - **Change it:** edit `main.js`, save, then **Reload all** on the same page. Everything the extension added is taken away and it runs again, so you see your change at once.
-- **Where they live:** `%APPDATA%\Aether\aether-extensions\<id>\` (Yours › **Open the folder**).
+- **Where they live:** `%APPDATA%\Aether Native\aether-extensions\<id>\` (Yours › **Open the folder**).
 - **Share it with everyone:** put it on the Aether Marketplace with a pull request. Its README says how (Extensions › Aether Marketplace › **Share yours** opens it).
 
 > **Trust.** An extension can do what Aether can: read and change your files and run programs. Aether asks before it runs an extension the first time. Only run extensions you trust. Extensions you make with **New extension** are trusted, since they are yours.
