@@ -1,0 +1,41 @@
+{
+  "id": "everyday-skills",
+  "name": "Everyday Skills",
+  "version": "1.0.0",
+  "description": "Skills for everyday help from an AI: writing, studying, planning, deciding, budgets, translating, trips, presentations, videos and stories.",
+  "author": "Aether",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "writing"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "brainstorm",
+    "budget-helper",
+    "daily-planner",
+    "decide",
+    "explain-simply",
+    "fix-my-english",
+    "learn-anything",
+    "presentation",
+    "research-compare",
+    "resume-cover-letter",
+    "scam-check",
+    "solve-math",
+    "study-helper",
+    "summarize",
+    "translate",
+    "trip-planner",
+    "video-script",
+    "write-clearly",
+    "write-story"
+  ]
+}

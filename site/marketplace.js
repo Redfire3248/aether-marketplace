@@ -21,7 +21,7 @@
     }
     all.sort((a, b) => a.name.localeCompare(b.name));
 
-    const CATS = ['Themes', 'Pets', 'Code', 'Web', 'Writing', 'Tools'];
+    const CATS = ['Themes', 'Pets', 'Skills', 'Code', 'Web', 'Writing', 'Tools'];
     const inCat = (c) => all.filter((x) => x.category === c).length;
     const link = (x) => `extension.html?id=${encodeURIComponent(x.id)}${x.community ? '&amp;shared=1' : ''}`;
     if (cat && !CATS.includes(cat)) cat = '';

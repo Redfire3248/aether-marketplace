@@ -1,0 +1,30 @@
+{
+  "id": "anthropic-skills",
+  "name": "Anthropic Skills",
+  "version": "1.0.0",
+  "description": "Skills from Anthropic's open skill collection: front-end design, testing web apps, building MCP servers, making skills, generative art, design and themes.",
+  "author": "Anthropic (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "design"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "algorithmic-art",
+    "canvas-design",
+    "frontend-design",
+    "mcp-builder",
+    "skill-creator",
+    "theme-factory",
+    "web-artifacts-builder",
+    "webapp-testing"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superpowers-skills",
+  "name": "Superpowers Skills",
+  "version": "1.0.0",
+  "description": "The Superpowers way of working for coding agents: brainstorm first, write a plan, test-driven development, systematic debugging, code review and checking before saying done.",
+  "author": "Jesse Vincent (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "brainstorming",
+    "executing-plans",
+    "finishing-a-development-branch",
+    "receiving-code-review",
+    "requesting-code-review",
+    "systematic-debugging",
+    "test-driven-development",
+    "verification-before-completion",
+    "writing-plans",
+    "writing-skills"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "coding-skills",
+  "name": "Coding Skills",
+  "version": "1.0.0",
+  "description": "Skills for coding with an AI agent: debugging, tests, refactoring, websites, APIs, databases, git, deploying and more, in plain words.",
+  "author": "Aether",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "add-logging",
+    "automate-task",
+    "better-prompt",
+    "browser-extension",
+    "build-a-website",
+    "command-helper",
+    "convert-code",
+    "data-analysis",
+    "database-help",
+    "debug-anything",
+    "dependency-fix",
+    "deploy-app",
+    "explain-error",
+    "fix-layout",
+    "git-rescue",
+    "make-a-bot",
+    "make-a-game",
+    "make-a-plan",
+    "make-exe",
+    "new-project",
+    "refactor-safely",
+    "regex-helper",
+    "secure-code",
+    "speed-it-up",
+    "understand-codebase",
+    "use-an-api",
+    "verify-before-done",
+    "web-scraper",
+    "windows-fix",
+    "write-docs",
+    "write-tests"
+  ]
+}

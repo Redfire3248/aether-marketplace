@@ -1,0 +1,28 @@
+{
+  "id": "aether-skills",
+  "name": "Aether Skills",
+  "version": "1.0.0",
+  "description": "Aether's own know-how for AI agents: making games in Aether, pixel art, sound, Aether Script, publishing, and working in an Aether Lab project.",
+  "author": "Aether",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "games"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "aether-games",
+    "aether-lab",
+    "aether-pixel-art",
+    "aether-publish",
+    "aether-script",
+    "aether-sound"
+  ]
+}

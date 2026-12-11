@@ -60,7 +60,7 @@
   // address, so reading needs no sign-in and no key. Everything that comes back is checked before it is shown.
   const CLOUD = 'https://firestore.googleapis.com/v1/projects/aether-2c478/databases/(default)/documents/';
   const ID = /^[a-z0-9][a-z0-9-]{2,39}$/, IMG = /^data:image\/(png|jpeg|webp);base64,[a-z0-9+/=]+$/i;
-  const CATS = ['Themes', 'Pets', 'Code', 'Web', 'Writing', 'Tools'];
+  const CATS = ['Themes', 'Pets', 'Skills', 'Code', 'Web', 'Writing', 'Tools'];
   const val = (v) => (!v ? null : 'stringValue' in v ? v.stringValue : 'integerValue' in v ? +v.integerValue : 'doubleValue' in v ? v.doubleValue
     : 'booleanValue' in v ? v.booleanValue : 'timestampValue' in v ? v.timestampValue : 'arrayValue' in v ? (v.arrayValue.values || []).map(val) : null);
   const fieldsOf = (doc) => Object.fromEntries(Object.entries((doc && doc.fields) || {}).map(([k, v]) => [k, val(v)]));
