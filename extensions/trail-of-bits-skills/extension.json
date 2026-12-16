@@ -1,0 +1,28 @@
+{
+  "id": "trail-of-bits-skills",
+  "name": "Trail of Bits Security Skills",
+  "version": "1.0.0",
+  "description": "Security skills from Trail of Bits: security review of changes, sharp edges in APIs and settings, checking suspected bugs, Rust and C/C++ security review, and building context before an audit.",
+  "author": "Trail of Bits (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "security"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "audit-context-building",
+    "c-review",
+    "differential-review",
+    "fp-check",
+    "rust-review",
+    "sharp-edges"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "trail-of-bits-code-skills",
+  "name": "Trail of Bits Code Skills",
+  "version": "1.0.0",
+  "description": "Code skills from Trail of Bits: property-based testing, modern Python tooling (uv, ruff, ty) and modern, safer C++.",
+  "author": "Trail of Bits (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "modern-cpp",
+    "modern-python",
+    "property-based-testing"
+  ]
+}

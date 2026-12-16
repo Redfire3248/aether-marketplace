@@ -1,0 +1,32 @@
+{
+  "id": "matt-pocock-skills",
+  "name": "Matt Pocock Skills",
+  "version": "1.0.0",
+  "description": "Skills for real engineers: a tight loop for hard bugs, test-first work, deep modules, domain models and ADRs, throwaway prototypes, code review, being grilled on a plan, learning, and handoffs.",
+  "author": "Matt Pocock (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "code-review",
+    "codebase-design",
+    "diagnosing-bugs",
+    "domain-modeling",
+    "grilling",
+    "handoff",
+    "prototype",
+    "tdd",
+    "teach",
+    "writing-for-agents"
+  ]
+}

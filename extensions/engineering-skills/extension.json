@@ -1,0 +1,32 @@
+{
+  "id": "engineering-skills",
+  "name": "Engineering Skills",
+  "version": "1.0.0",
+  "description": "Engineering skills for coding agents, for building: sharpen the idea, write a spec, plan the tasks, build in small checked steps, design APIs and front ends, and simplify code.",
+  "author": "Addy Osmani (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "accessibility-engineering",
+    "api-and-interface-design",
+    "code-simplification",
+    "frontend-ui-engineering",
+    "idea-refine",
+    "incremental-implementation",
+    "interview-me",
+    "planning-and-task-breakdown",
+    "source-driven-development",
+    "spec-driven-development"
+  ]
+}

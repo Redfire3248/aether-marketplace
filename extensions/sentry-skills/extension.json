@@ -1,0 +1,27 @@
+{
+  "id": "sentry-skills",
+  "name": "Sentry Skills",
+  "version": "1.0.0",
+  "description": "Skills the Sentry team uses: find bugs in a branch, an OWASP-based security review, AGENTS.md and CLAUDE.md files, pull request write-ups and better prompts.",
+  "author": "Sentry (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "agents-md",
+    "find-bugs",
+    "pr-writer",
+    "prompt-optimizer",
+    "security-review"
+  ]
+}

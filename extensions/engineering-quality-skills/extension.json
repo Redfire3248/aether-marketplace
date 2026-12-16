@@ -1,0 +1,32 @@
+{
+  "id": "engineering-quality-skills",
+  "name": "Engineering Quality Skills",
+  "version": "1.0.0",
+  "description": "Engineering skills for coding agents, for quality and shipping: code review, debugging, security, speed, logs and metrics, CI/CD, Git, docs and ADRs, migrations and launches.",
+  "author": "Addy Osmani (packed by Aether)",
+  "icon": "book",
+  "tags": [
+    "skills",
+    "ai",
+    "code"
+  ],
+  "category": "Skills",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "scripts": false,
+  "skills": [
+    "ci-cd-and-automation",
+    "code-review-and-quality",
+    "debugging-and-error-recovery",
+    "deprecation-and-migration",
+    "documentation-and-adrs",
+    "git-workflow-and-versioning",
+    "observability-and-instrumentation",
+    "performance-optimization",
+    "security-and-hardening",
+    "shipping-and-launch"
+  ]
+}
