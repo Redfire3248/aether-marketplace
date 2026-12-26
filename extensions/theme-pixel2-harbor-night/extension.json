@@ -1,0 +1,78 @@
+{
+  "id": "theme-pixel2-harbor-night",
+  "name": "Pixel 2.0 Harbor Night",
+  "version": "1.0.0",
+  "description": "A night at the docks: deep navy with brass and sea blue.",
+  "author": "Aether",
+  "main": "main.js",
+  "icon": "palette",
+  "tags": [
+    "themes",
+    "dark",
+    "pixel"
+  ],
+  "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "preview": {
+    "bg": "#161d27",
+    "panel": "#232e3e",
+    "editor": "#1c2633",
+    "border": "#090b0e",
+    "text": "#d4dbe5",
+    "muted": "#99a4b2",
+    "accent": "#d8b45a",
+    "accentText": "#211a08",
+    "keyword": "#e0c27b",
+    "string": "#7be0ad",
+    "fn": "#7bbee0",
+    "number": "#e0aa7b",
+    "comment": "#828e9d"
+  },
+  "aether": ">=2.0.23",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-pixel2-harbor-night",
+      "name": "Pixel 2.0 Harbor Night",
+      "dark": true,
+      "pack": "Pixel 2.0 Colours",
+      "style": "pixel2",
+      "pair": "theme-pixel2-harbor-day",
+      "ui": {
+        "bg": "#161d27",
+        "panel": "#232e3e",
+        "editor": "#1c2633",
+        "elevated": "#2b394d",
+        "hover": "#33445b",
+        "border": "#090b0e",
+        "text": "#d4dbe5",
+        "muted": "#99a4b2",
+        "faint": "#6b7889",
+        "accent": "#d8b45a",
+        "accent2": "#5fb7c9",
+        "accentText": "#211a08",
+        "danger": "#ff6f6a",
+        "warn": "#ffc54d",
+        "ok": "#82d67d"
+      },
+      "syntax": {
+        "keyword": "e0c27b",
+        "string": "7be0ad",
+        "number": "e0aa7b",
+        "comment": "828e9d",
+        "fn": "7bbee0",
+        "type": "a57be0",
+        "variable": "d4dbe5",
+        "operator": "7bd8e0",
+        "tag": "e0837b",
+        "attr": "a78ad1",
+        "regexp": "7be0c7",
+        "constant": "d6ab85"
+      }
+    }
+  ]
+}

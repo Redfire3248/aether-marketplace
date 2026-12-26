@@ -1,0 +1,78 @@
+{
+  "id": "theme-pixel2-lichen-night",
+  "name": "Pixel 2.0 Lichen Night",
+  "version": "1.0.0",
+  "description": "Grey stone with moss on it: soft grey-green with a yellow.",
+  "author": "Aether",
+  "main": "main.js",
+  "icon": "palette",
+  "tags": [
+    "themes",
+    "dark",
+    "pixel"
+  ],
+  "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "preview": {
+    "bg": "#1d211c",
+    "panel": "#2e342d",
+    "editor": "#252b24",
+    "border": "#0b0c0b",
+    "text": "#deeadc",
+    "muted": "#9bb096",
+    "accent": "#e3cf4d",
+    "accentText": "#231f06",
+    "keyword": "#e0d37b",
+    "string": "#7be07b",
+    "fn": "#7bc7e0",
+    "number": "#e0ad7b",
+    "comment": "#839a7e"
+  },
+  "aether": ">=2.0.23",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-pixel2-lichen-night",
+      "name": "Pixel 2.0 Lichen Night",
+      "dark": true,
+      "pack": "Pixel 2.0 Colours",
+      "style": "pixel2",
+      "pair": "theme-pixel2-lichen-day",
+      "ui": {
+        "bg": "#1d211c",
+        "panel": "#2e342d",
+        "editor": "#252b24",
+        "elevated": "#394137",
+        "hover": "#444d42",
+        "border": "#0b0c0b",
+        "text": "#deeadc",
+        "muted": "#9bb096",
+        "faint": "#6c8367",
+        "accent": "#e3cf4d",
+        "accent2": "#76c0a0",
+        "accentText": "#231f06",
+        "danger": "#ff6f6a",
+        "warn": "#ffc54d",
+        "ok": "#82d67d"
+      },
+      "syntax": {
+        "keyword": "e0d37b",
+        "string": "7be07b",
+        "number": "e0ad7b",
+        "comment": "839a7e",
+        "fn": "7bc7e0",
+        "type": "ad7be0",
+        "variable": "deeadc",
+        "operator": "7be0c7",
+        "tag": "e08c7b",
+        "attr": "ad8ad1",
+        "regexp": "7be0ad",
+        "constant": "d6ad85"
+      }
+    }
+  ]
+}

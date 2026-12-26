@@ -1,0 +1,78 @@
+{
+  "id": "theme-calm-sage-day",
+  "name": "Sage Day",
+  "version": "1.0.0",
+  "description": "Dried herbs on a shelf: muted greens with a little gold.",
+  "author": "Aether",
+  "main": "main.js",
+  "icon": "palette",
+  "tags": [
+    "themes",
+    "light",
+    "calm"
+  ],
+  "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "preview": {
+    "bg": "#e4e7e4",
+    "panel": "#edf0ed",
+    "editor": "#f5f7f5",
+    "border": "#c5c9c5",
+    "text": "#213121",
+    "muted": "#4c614c",
+    "accent": "#3c6b3a",
+    "accentText": "#ffffff",
+    "keyword": "#178217",
+    "string": "#91691a",
+    "fn": "#1c719c",
+    "number": "#9c511c",
+    "comment": "#5d775d"
+  },
+  "aether": ">=2.0.23",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-calm-sage-day",
+      "name": "Sage Day",
+      "dark": false,
+      "pack": "Calm",
+      "style": "default",
+      "pair": "theme-calm-sage-night",
+      "ui": {
+        "bg": "#e4e7e4",
+        "panel": "#edf0ed",
+        "editor": "#f5f7f5",
+        "elevated": "#fafafa",
+        "hover": "#dee3de",
+        "border": "#c5c9c5",
+        "text": "#213121",
+        "muted": "#4c614c",
+        "faint": "#768f76",
+        "accent": "#3c6b3a",
+        "accent2": "#7a5524",
+        "accentText": "#ffffff",
+        "danger": "#b02a2a",
+        "warn": "#8a5200",
+        "ok": "#2c6b2f"
+      },
+      "syntax": {
+        "keyword": "178217",
+        "string": "91691a",
+        "number": "9c511c",
+        "comment": "5d775d",
+        "fn": "1c719c",
+        "type": "711c9c",
+        "variable": "213121",
+        "operator": "177e6d",
+        "tag": "9c1c1c",
+        "attr": "6b2f89",
+        "regexp": "178054",
+        "constant": "8f5328"
+      }
+    }
+  ]
+}

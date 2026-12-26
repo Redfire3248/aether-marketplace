@@ -1,0 +1,78 @@
+{
+  "id": "theme-pixel2-heather-night",
+  "name": "Pixel 2.0 Heather Night",
+  "version": "1.0.0",
+  "description": "A hill in late summer: grey violet with golden light.",
+  "author": "Aether",
+  "main": "main.js",
+  "icon": "palette",
+  "tags": [
+    "themes",
+    "dark",
+    "pixel"
+  ],
+  "category": "Themes",
+  "apps": [
+    "aether",
+    "game-maker",
+    "lab"
+  ],
+  "preview": {
+    "bg": "#1e1a23",
+    "panel": "#2f2938",
+    "editor": "#26212e",
+    "border": "#0b0a0d",
+    "text": "#dad2e4",
+    "muted": "#a59ab3",
+    "accent": "#e8b84a",
+    "accentText": "#241b05",
+    "keyword": "#e0be7b",
+    "string": "#8ce07b",
+    "fn": "#7bade0",
+    "number": "#e0a57b",
+    "comment": "#9287a1"
+  },
+  "aether": ">=2.0.23",
+  "scripts": false,
+  "themes": [
+    {
+      "id": "theme-pixel2-heather-night",
+      "name": "Pixel 2.0 Heather Night",
+      "dark": true,
+      "pack": "Pixel 2.0 Colours",
+      "style": "pixel2",
+      "pair": "theme-pixel2-heather-day",
+      "ui": {
+        "bg": "#1e1a23",
+        "panel": "#2f2938",
+        "editor": "#26212e",
+        "elevated": "#3a3246",
+        "hover": "#453c53",
+        "border": "#0b0a0d",
+        "text": "#dad2e4",
+        "muted": "#a59ab3",
+        "faint": "#7d708f",
+        "accent": "#e8b84a",
+        "accent2": "#b79cf0",
+        "accentText": "#241b05",
+        "danger": "#ff6f6a",
+        "warn": "#ffc54d",
+        "ok": "#82d67d"
+      },
+      "syntax": {
+        "keyword": "e0be7b",
+        "string": "8ce07b",
+        "number": "e0a57b",
+        "comment": "9287a1",
+        "fn": "7bade0",
+        "type": "be7be0",
+        "variable": "dad2e4",
+        "operator": "7bd8e0",
+        "tag": "e07b9d",
+        "attr": "b98ad1",
+        "regexp": "7be0be",
+        "constant": "d6a785"
+      }
+    }
+  ]
+}

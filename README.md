@@ -47,6 +47,8 @@ They install in a moment, start at once, and update with one click when a new ve
 | [Tokyo Rain](extensions/theme-tokyo-rain) | Theme. City lights in the rain: deep indigo with neon signs. |
 | [Lavender Mist](extensions/theme-lavender-mist) | Theme. Light and soft: pale purple with deep violet ink. |
 | [Matcha](extensions/theme-matcha) | Theme. Calm and light: creamy green tea with deep leaf green. |
+| [Pixel 2.0 Colours Pack](extensions/theme-pack-pixel2) | Themes. Six in the Pixel 2.0 look, each with a night and a day version: Clay, Harbor, Orchard, Lichen, Coral and Heather (each is also here on its own). |
+| [Calm Theme Pack](extensions/theme-pack-calm) | Themes. Three quiet ones, each with a night and a day version: Driftwood, Fog and Sage (each is also here on its own). |
 
 ## Share your own
 
